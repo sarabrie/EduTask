@@ -8,24 +8,24 @@ INSERT INTO StudentGroups (name) VALUES
 
 -- USERS
 INSERT INTO Users (id, name, email, password, role, groupId) VALUES
-(1, 'מנהלת מערכת', 'admin@college.com', 'admin123', 'admin', NULL),
-(2, 'ד"ר רחל לוי', 'rachel@college.com', 'pass123', 'lecturer', NULL),
-(3, 'פרופ מרים כץ', 'miriam@college.com', 'pass123', 'lecturer', NULL),
+(1, 'מנהלת מערכת', 'admin@college.com', '$2b$10$/B0.fiBKQ8HInZ8Z0gB/.OttuH5gq5NG.yjBrsQSIDZMTmIR0.Klm', 'admin', NULL),
+(2, 'ד"ר רחל לוי', 'rachel@college.com', '$2b$10$LetWMdb7s0sd9GMpDoyao.I2i.45lmKUAQykM0z1AYiE2aqggerg6', 'lecturer', NULL),
+(3, 'פרופ מרים כץ', 'miriam@college.com', '$2b$10$LetWMdb7s0sd9GMpDoyao.I2i.45lmKUAQykM0z1AYiE2aqggerg6', 'lecturer', NULL),
 -- קבוצה א
-(4,  'נועה כהן',      'noa@college.com',     'pass123', 'student', 1),
-(5,  'תמר גולן',      'tamar@college.com',    'pass123', 'student', 1),
-(6,  'שירה אברהם',    'shira@college.com',    'pass123', 'student', 1),
-(7,  'מיכל דוד',      'michal@college.com',   'pass123', 'student', 1),
+(4,  'נועה כהן',      'noa@college.com',     '$2b$10$LetWMdb7s0sd9GMpDoyao.I2i.45lmKUAQykM0z1AYiE2aqggerg6', 'student', 1),
+(5,  'תמר גולן',      'tamar@college.com',    '$2b$10$LetWMdb7s0sd9GMpDoyao.I2i.45lmKUAQykM0z1AYiE2aqggerg6', 'student', 1),
+(6,  'שירה אברהם',    'shira@college.com',    '$2b$10$LetWMdb7s0sd9GMpDoyao.I2i.45lmKUAQykM0z1AYiE2aqggerg6', 'student', 1),
+(7,  'מיכל דוד',      'michal@college.com',   '$2b$10$LetWMdb7s0sd9GMpDoyao.I2i.45lmKUAQykM0z1AYiE2aqggerg6', 'student', 1),
 -- קבוצה ב
-(8,  'אורית פרץ',     'orit@college.com',     'pass123', 'student', 2),
-(9,  'דנה שפירא',     'dana@college.com',     'pass123', 'student', 2),
-(10, 'יעל ביטון',     'yael@college.com',     'pass123', 'student', 2),
-(11, 'הדס מזרחי',     'hadas@college.com',    'pass123', 'student', 2),
+(8,  'אורית פרץ',     'orit@college.com',     '$2b$10$LetWMdb7s0sd9GMpDoyao.I2i.45lmKUAQykM0z1AYiE2aqggerg6', 'student', 2),
+(9,  'דנה שפירא',     'dana@college.com',     '$2b$10$LetWMdb7s0sd9GMpDoyao.I2i.45lmKUAQykM0z1AYiE2aqggerg6', 'student', 2),
+(10, 'יעל ביטון',     'yael@college.com',     '$2b$10$LetWMdb7s0sd9GMpDoyao.I2i.45lmKUAQykM0z1AYiE2aqggerg6', 'student', 2),
+(11, 'הדס מזרחי',     'hadas@college.com',    '$2b$10$LetWMdb7s0sd9GMpDoyao.I2i.45lmKUAQykM0z1AYiE2aqggerg6', 'student', 2),
 -- קבוצה ג
-(12, 'ליאור חיים',    'lior@college.com',     'pass123', 'student', 3),
-(13, 'רוני אשכנזי',   'roni@college.com',     'pass123', 'student', 3),
-(14, 'גל בן דוד',     'gal@college.com',      'pass123', 'student', 3),
-(15, 'עדי שלום',      'adi@college.com',      'pass123', 'student', 3);
+(12, 'ליאור חיים',    'lior@college.com',     '$2b$10$LetWMdb7s0sd9GMpDoyao.I2i.45lmKUAQykM0z1AYiE2aqggerg6', 'student', 3),
+(13, 'רוני אשכנזי',   'roni@college.com',     '$2b$10$LetWMdb7s0sd9GMpDoyao.I2i.45lmKUAQykM0z1AYiE2aqggerg6', 'student', 3),
+(14, 'גל בן דוד',     'gal@college.com',      '$2b$10$LetWMdb7s0sd9GMpDoyao.I2i.45lmKUAQykM0z1AYiE2aqggerg6', 'student', 3),
+(15, 'עדי שלום',      'adi@college.com',      '$2b$10$LetWMdb7s0sd9GMpDoyao.I2i.45lmKUAQykM0z1AYiE2aqggerg6', 'student', 3);
 
 -- =========================
 -- ASSIGNMENTS - קבוצה א (רחל לוי)

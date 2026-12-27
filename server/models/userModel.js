@@ -1,6 +1,11 @@
+const bcrypt = require("bcryptjs");
 const db = require("../database/db");
 
+const SALT_ROUNDS = 10;
+const hashPassword = (password) => bcrypt.hash(password, SALT_ROUNDS);
+
 const updateMyProfile = async (id, user) => {
+  if (user.password) user = { ...user, password: await hashPassword(user.password) };
   const fields = Object.keys(user);
   if (fields.length === 0) return true;
 
@@ -20,10 +25,11 @@ const getAllUsers = async () => {
 
 const verifyPassword = async (id, password) => {
   const [rows] = await db.query(
-    "SELECT 1 FROM Users WHERE id = ? AND password = ?",
-    [id, password]
+    "SELECT password FROM Users WHERE id = ?",
+    [id]
   );
-  return rows.length > 0;
+  if (rows.length === 0) return false;
+  return bcrypt.compare(password, rows[0].password);
 };
 
 const getUserById = async (id) => {
@@ -44,11 +50,12 @@ const getUserByEmail = async (email) => {
 
 const createUser = async (user) => {
   const { id, name, email, password, role, groupId = null } = user;
+  const passwordHash = await hashPassword(password);
 
   await db.query(
     `INSERT INTO Users (id, name, email, password, role, groupId)
      VALUES (?, ?, ?, ?, ?, ?)`,
-    [id, name, email, password, role, groupId]
+    [id, name, email, passwordHash, role, groupId]
   );
 
   return {

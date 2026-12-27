@@ -1,5 +1,6 @@
 const userModel = require("../models/userModel");
 const jwt = require("jsonwebtoken");
+const bcrypt = require("bcryptjs");
 
 const login = async (req, res, next) => {
   try {
@@ -10,7 +11,7 @@ const login = async (req, res, next) => {
 
     const user = await userModel.getUserByEmail(email);
 
-    if (!user || user.password !== password)
+    if (!user || !(await bcrypt.compare(password, user.password)))
       return res.status(401).json({ message: "Invalid email or password" });
 
     const token = jwt.sign(

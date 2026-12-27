@@ -3,7 +3,7 @@
 A full-stack assignment management system with separate areas for students, lecturers and administrators. Built as a full-stack final project.
 
 ## Features
-- JWT authentication and role-based areas (student / lecturer / admin)
+- JWT authentication with bcrypt-hashed passwords, and role-based areas (student / lecturer / admin)
 - Management of users, student groups, assignments and submissions
 - File submission, grading and lecturer comments
 - Reports for administrators
@@ -16,6 +16,8 @@ React 19, React Router, Vite · Node.js, Express 5, Multer · MySQL · JWT
 2. Create `server/.env` with `DB_HOST`, `DB_USER`, `DB_PASSWORD`, `DB_NAME=assignment_system`, `DB_PORT`, `PORT` and `JWT_SECRET`.
 3. `cd server && npm install && node server.js`
 4. `cd client && npm install && npm run dev`
+
+Demo logins (all from `seed.sql`, passwords stored as bcrypt hashes): admin `admin@college.com` / `admin123`; lecturers and students use `pass123` with the emails listed in `seed.sql`.
 
 Uploaded files are not included, so file links in the seed data do not resolve.
 
